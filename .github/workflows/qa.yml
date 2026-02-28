@@ -20,7 +20,7 @@ jobs:
       - name: Install Dependencies
         run: |
           npm install
-          npx playwright install
+          npx playwright install --with-deps
 
       - name: Run QA Script - 24f2007173@ds.study.iitm.ac.in
         run: node sum.js
