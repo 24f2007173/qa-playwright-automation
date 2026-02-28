@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
   const browser = await chromium.launch();
   const page = await browser.newPage();
 
-  const seeds = [55,56,57,58,59,60,61,62,63,64];
+  const seeds = [64,65,66,67,68,69,70,71,72,73];
   let grandTotal = 0;
 
   for (const seed of seeds) {
@@ -24,7 +24,7 @@ const { chromium } = require('playwright');
     grandTotal += total;
   }
 
-  console.log("FINAL TOTAL:", grandTotal);
+  console.log("TOTAL_SUM:", grandTotal);
 
   await browser.close();
 })();
